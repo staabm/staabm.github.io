@@ -59,13 +59,13 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [infection/infection](https://github.com/infection/infection) - [0.35.13](https://github.com/infection/infection/releases/tag/0.35.13) (today)
+- [nikic/PHP-Parser](https://github.com/nikic/PHP-Parser) - [v5.10.0](https://github.com/nikic/PHP-Parser/releases/tag/v5.10.0) (today)
+- [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) - [2.5.1](https://github.com/phpstan/phpdoc-parser/releases/tag/2.5.1) (today)
+- [kimai/kimai](https://github.com/kimai/kimai) - [2.74.0](https://github.com/kimai/kimai/releases/tag/2.74.0) (today)
 - [zizmorcore/zizmor-action](https://github.com/zizmorcore/zizmor-action) - [v0.10.0-rc1](https://github.com/zizmorcore/zizmor-action/releases/tag/v0.10.0-rc1) (1 day ago)
 - [bitExpert/phpstan-magento](https://github.com/bitExpert/phpstan-magento) - [v0.45.0](https://github.com/bitExpert/phpstan-magento/releases/tag/v0.45.0) (1 day ago)
 - [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.4](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.4) (2 days ago)
-- [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) - [2.4.2](https://github.com/phpstan/phpdoc-parser/releases/tag/2.4.2) (3 days ago)
 - [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) - [3.0.39](https://github.com/FriendsOfREDAXO/rexstan/releases/tag/3.0.39) (4 days ago)
 - [composer/composer](https://github.com/composer/composer) - [2.11.3](https://github.com/composer/composer/releases/tag/2.11.3) (4 days ago)
-- [kimai/kimai](https://github.com/kimai/kimai) - [2.73.0](https://github.com/kimai/kimai/releases/tag/2.73.0) (5 days ago)
 - [phpstan/phpstan-strict-rules](https://github.com/phpstan/phpstan-strict-rules) - [2.1.2](https://github.com/phpstan/phpstan-strict-rules/releases/tag/2.1.2) (5 days ago)
-- [phpstan/phpstan-deprecation-rules](https://github.com/phpstan/phpstan-deprecation-rules) - [2.0.6](https://github.com/phpstan/phpstan-deprecation-rules/releases/tag/2.0.6) (5 days ago)
-- [paratestphp/paratest](https://github.com/paratestphp/paratest) - [v7.30.0](https://github.com/paratestphp/paratest/releases/tag/v7.30.0) (5 days ago)
