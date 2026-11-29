@@ -40,6 +40,11 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Fix &#34;Call to method PHPUnit\Metadata\Metadata::isIgnorePhpunitWarnings() with incorrect case: isIgnorePHPUnitWarnings&#34;](https://github.com/sebastianbergmann/phpunit/pull/7184) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
+- [Fix outdated `@phpstan-ignore` inline-phpdocs](https://github.com/sebastianbergmann/phpunit/pull/7183) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
+- [Removed the unnecessary `Emitter` arguments from `XmlConfiguration\Loader` instantiations](https://github.com/sebastianbergmann/phpunit/pull/7182) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
+- [DataProviderClosure: Type closure parameter](https://github.com/sebastianbergmann/phpunit/pull/7181) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
+- [Support `#[DataProviderClosure]` in the type checking rule](https://github.com/phpstan/phpstan-phpunit/pull/370) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (today)
 - [Fix DataProviderDeclaration rule might fix wrong same named method in file](https://github.com/phpstan/phpstan-phpunit/pull/367) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 days ago)
 - [Make `phpunit.dataProviderPublic` auto-fixable](https://github.com/phpstan/phpstan-phpunit/pull/366) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 days ago)
 - [Don&#39;t crash analysis on wrongly typed argument values](https://github.com/phpstan/phpstan-phpunit/pull/365) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 days ago)
@@ -50,16 +55,11 @@
 - [prepare next iteration](https://github.com/FriendsOfREDAXO/rexstan/pull/1114) on [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (5 days ago)
 - [Prepare next iteration](https://github.com/FriendsOfREDAXO/rexstan/pull/1113) on [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (5 days ago)
 - [Fix phpstan-dba](https://github.com/FriendsOfREDAXO/rexstan/pull/1112) on [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (5 days ago)
-- [Reproduce bug15813](https://github.com/phpstan/phpstan/pull/15814) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (5 days ago)
-- [Reproduce bug15813](https://github.com/phpstan/phpstan-src/pull/7142) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
-- [Fix ArgumentsNormalizer::getArgByPositionOrName() asymmetry](https://github.com/phpstan/phpstan-src/pull/7126) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
-- [Simplify rules handling only one argument](https://github.com/phpstan/phpstan-src/pull/7125) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
-- [Functions executing a external program can produce any side-effect](https://github.com/staabm/side-effects-detector/pull/41) on [staabm/side-effects-detector](https://github.com/staabm/side-effects-detector) (1 week ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
-- [infection/infection](https://github.com/infection/infection) - [0.35.13](https://github.com/infection/infection/releases/tag/0.35.13) (1 day ago)
+- [infection/infection](https://github.com/infection/infection) - [0.35.14](https://github.com/infection/infection/releases/tag/0.35.14) (today)
 - [nikic/PHP-Parser](https://github.com/nikic/PHP-Parser) - [v5.10.0](https://github.com/nikic/PHP-Parser/releases/tag/v5.10.0) (1 day ago)
 - [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) - [2.5.1](https://github.com/phpstan/phpdoc-parser/releases/tag/2.5.1) (1 day ago)
 - [kimai/kimai](https://github.com/kimai/kimai) - [2.74.0](https://github.com/kimai/kimai/releases/tag/2.74.0) (1 day ago)
