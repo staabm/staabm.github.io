@@ -40,6 +40,13 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Fix &#34;Property is never read, only written&#34; false positive, when initialized by ref](https://github.com/phpstan/phpstan-src/pull/7253) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
+- [Job expects a list of strings for phpSettings](https://github.com/sebastianbergmann/phpunit/pull/7189) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
+- [PropertyCheckedToStringMapperTest: Fix parameter types](https://github.com/sebastianbergmann/phpunit/pull/7188) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
+- [Fix missing imports](https://github.com/sebastianbergmann/phpunit/pull/7187) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
+- [Use turbocov coverage driver on PHP 8.4&#43;](https://github.com/phpstan/build-infection/pull/108) on [phpstan/build-infection](https://github.com/phpstan/build-infection) (today)
+- [Setup PHPStan for `tests/unit/`](https://github.com/sebastianbergmann/phpunit/pull/7186) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
+- [Fix &#34;*IsEqual::toString() invoked with 1 parameter, 0 required. &#34;](https://github.com/sebastianbergmann/phpunit/pull/7185) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
 - [Fix &#34;Call to method PHPUnit\Metadata\Metadata::isIgnorePhpunitWarnings() with incorrect case: isIgnorePHPUnitWarnings&#34;](https://github.com/sebastianbergmann/phpunit/pull/7184) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
 - [Fix outdated `@phpstan-ignore` inline-phpdocs](https://github.com/sebastianbergmann/phpunit/pull/7183) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
 - [Removed the unnecessary `Emitter` arguments from `XmlConfiguration\Loader` instantiations](https://github.com/sebastianbergmann/phpunit/pull/7182) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
@@ -48,17 +55,11 @@
 - [Fix DataProviderDeclaration rule might fix wrong same named method in file](https://github.com/phpstan/phpstan-phpunit/pull/367) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 days ago)
 - [Make `phpunit.dataProviderPublic` auto-fixable](https://github.com/phpstan/phpstan-phpunit/pull/366) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 days ago)
 - [Don&#39;t crash analysis on wrongly typed argument values](https://github.com/phpstan/phpstan-phpunit/pull/365) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 days ago)
-- [Some `#[RequiresPhp]` errors are autofixable](https://github.com/phpstan/phpstan-phpunit/pull/362) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (4 days ago)
-- [OperatorBracketSniff: Remove dead code](https://github.com/PHPCSStandards/PHP_CodeSniffer/pull/1557) on [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (4 days ago)
-- [Remove always overwritten variable](https://github.com/PHPCSStandards/PHP_CodeSniffer/pull/1556) on [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (4 days ago)
-- [Fix tokenizing of `T_SWITCH` after a case keyword](https://github.com/PHPCSStandards/PHP_CodeSniffer/pull/1555) on [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (4 days ago)
-- [prepare next iteration](https://github.com/FriendsOfREDAXO/rexstan/pull/1114) on [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (5 days ago)
-- [Prepare next iteration](https://github.com/FriendsOfREDAXO/rexstan/pull/1113) on [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (5 days ago)
-- [Fix phpstan-dba](https://github.com/FriendsOfREDAXO/rexstan/pull/1112) on [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (5 days ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
+- [thecodingmachine/phpstan-safe-rule](https://github.com/thecodingmachine/phpstan-safe-rule) - [v1.5.0](https://github.com/thecodingmachine/phpstan-safe-rule/releases/tag/v1.5.0) (today)
 - [infection/infection](https://github.com/infection/infection) - [0.35.14](https://github.com/infection/infection/releases/tag/0.35.14) (today)
 - [nikic/PHP-Parser](https://github.com/nikic/PHP-Parser) - [v5.10.0](https://github.com/nikic/PHP-Parser/releases/tag/v5.10.0) (1 day ago)
 - [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) - [2.5.1](https://github.com/phpstan/phpdoc-parser/releases/tag/2.5.1) (1 day ago)
@@ -68,4 +69,3 @@
 - [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.4](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.4) (3 days ago)
 - [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) - [3.0.39](https://github.com/FriendsOfREDAXO/rexstan/releases/tag/3.0.39) (5 days ago)
 - [composer/composer](https://github.com/composer/composer) - [2.11.3](https://github.com/composer/composer/releases/tag/2.11.3) (5 days ago)
-- [phpstan/phpstan-strict-rules](https://github.com/phpstan/phpstan-strict-rules) - [2.1.2](https://github.com/phpstan/phpstan-strict-rules/releases/tag/2.1.2) (6 days ago)
