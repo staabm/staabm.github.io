@@ -3,7 +3,7 @@
 
 #### 💻 Check out what I'm currently working on
 
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (today)
 - [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
 - [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (5 days ago)
 - [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (6 days ago)
@@ -40,6 +40,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Fix &#34;*IsEqual::toString() invoked with 1 parameter, 0 required. &#34;](https://github.com/sebastianbergmann/phpunit/pull/7193) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
+- [Job expects a list of strings](https://github.com/sebastianbergmann/phpunit/pull/7190) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
 - [Fix &#34;Property is never read, only written&#34; false positive, when initialized by ref](https://github.com/phpstan/phpstan-src/pull/7253) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 day ago)
 - [Job expects a list of strings for phpSettings](https://github.com/sebastianbergmann/phpunit/pull/7189) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 day ago)
 - [PropertyCheckedToStringMapperTest: Fix parameter types](https://github.com/sebastianbergmann/phpunit/pull/7188) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 day ago)
@@ -53,12 +55,11 @@
 - [DataProviderClosure: Type closure parameter](https://github.com/sebastianbergmann/phpunit/pull/7181) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 day ago)
 - [Support `#[DataProviderClosure]` in the type checking rule](https://github.com/phpstan/phpstan-phpunit/pull/370) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
 - [Fix DataProviderDeclaration rule might fix wrong same named method in file](https://github.com/phpstan/phpstan-phpunit/pull/367) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (3 days ago)
-- [Make `phpunit.dataProviderPublic` auto-fixable](https://github.com/phpstan/phpstan-phpunit/pull/366) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (3 days ago)
-- [Don&#39;t crash analysis on wrongly typed argument values](https://github.com/phpstan/phpstan-phpunit/pull/365) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (3 days ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
+- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.20.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.20.0) (today)
 - [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.5](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.5) (1 day ago)
 - [phpstan/phpstan-symfony](https://github.com/phpstan/phpstan-symfony) - [2.1.3](https://github.com/phpstan/phpstan-symfony/releases/tag/2.1.3) (1 day ago)
 - [thecodingmachine/phpstan-safe-rule](https://github.com/thecodingmachine/phpstan-safe-rule) - [v1.5.0](https://github.com/thecodingmachine/phpstan-safe-rule/releases/tag/v1.5.0) (1 day ago)
@@ -68,4 +69,3 @@
 - [kimai/kimai](https://github.com/kimai/kimai) - [2.74.0](https://github.com/kimai/kimai/releases/tag/2.74.0) (2 days ago)
 - [zizmorcore/zizmor-action](https://github.com/zizmorcore/zizmor-action) - [v0.10.0-rc1](https://github.com/zizmorcore/zizmor-action/releases/tag/v0.10.0-rc1) (3 days ago)
 - [bitExpert/phpstan-magento](https://github.com/bitExpert/phpstan-magento) - [v0.45.0](https://github.com/bitExpert/phpstan-magento/releases/tag/v0.45.0) (3 days ago)
-- [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) - [3.0.39](https://github.com/FriendsOfREDAXO/rexstan/releases/tag/3.0.39) (6 days ago)
