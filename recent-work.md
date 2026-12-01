@@ -3,16 +3,16 @@
 
 #### 💻 Check out what I'm currently working on
 
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 day ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
+- [phpstan/phpstan-deprecation-rules](https://github.com/phpstan/phpstan-deprecation-rules) (today)
+- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
 - [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
-- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
 - [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (6 days ago)
 - [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (1 week ago)
 - [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) (1 week ago)
 - [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) (1 week ago)
 - [phpstan/build-cs](https://github.com/phpstan/build-cs) (1 week ago)
 - [rectorphp/rector-src](https://github.com/rectorphp/rector-src) (2 weeks ago)
-- [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (3 weeks ago)
 
 
 #### 📜 My recent blog posts
@@ -40,6 +40,10 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Turn test-classes final](https://github.com/sebastianbergmann/phpunit/pull/7200) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
+- [Report deprecated `SORT_LOCALE_STRING` constant on PHP8.6&#43;](https://github.com/phpstan/phpstan-deprecation-rules/pull/222) on [phpstan/phpstan-deprecation-rules](https://github.com/phpstan/phpstan-deprecation-rules) (today)
+- [Support description after deprection version in PHPStorm stubs](https://github.com/phpstan/phpstan-src/pull/7276) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
+- [Report deprecated MB_ONIGURUMA_VERSION constant on PHP8.6&#43;](https://github.com/phpstan/phpstan-deprecation-rules/pull/221) on [phpstan/phpstan-deprecation-rules](https://github.com/phpstan/phpstan-deprecation-rules) (today)
 - [Assert recorded event is not null before accessing telemetry](https://github.com/sebastianbergmann/phpunit/pull/7197) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 day ago)
 - [Assert comparison failure is not null before accessing its values](https://github.com/sebastianbergmann/phpunit/pull/7196) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 day ago)
 - [remove phpstan/extension-installer; install phpstan-phpunit for analysis of `tests/unit/`](https://github.com/sebastianbergmann/phpunit/pull/7195) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 day ago)
@@ -51,21 +55,17 @@
 - [PropertyCheckedToStringMapperTest: Fix parameter types](https://github.com/sebastianbergmann/phpunit/pull/7188) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 days ago)
 - [Fix missing imports](https://github.com/sebastianbergmann/phpunit/pull/7187) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 days ago)
 - [Use turbocov coverage driver on PHP 8.4&#43;](https://github.com/phpstan/build-infection/pull/108) on [phpstan/build-infection](https://github.com/phpstan/build-infection) (2 days ago)
-- [Setup PHPStan for `tests/unit/`](https://github.com/sebastianbergmann/phpunit/pull/7186) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 days ago)
-- [Fix &#34;*IsEqual::toString() invoked with 1 parameter, 0 required. &#34;](https://github.com/sebastianbergmann/phpunit/pull/7185) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 days ago)
-- [Fix &#34;Call to method PHPUnit\Metadata\Metadata::isIgnorePhpunitWarnings() with incorrect case: isIgnorePHPUnitWarnings&#34;](https://github.com/sebastianbergmann/phpunit/pull/7184) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 days ago)
-- [Fix outdated `@phpstan-ignore` inline-phpdocs](https://github.com/sebastianbergmann/phpunit/pull/7183) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 days ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
+- [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) - [2.6.0](https://github.com/phpstan/phpdoc-parser/releases/tag/2.6.0) (today)
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.6](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.6) (today)
+- [infection/infection](https://github.com/infection/infection) - [0.35.15](https://github.com/infection/infection/releases/tag/0.35.15) (today)
 - [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - [0.1.2](https://github.com/shipmonk-rnd/turbocov/releases/tag/0.1.2) (1 day ago)
 - [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.21.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.21.0) (1 day ago)
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.5](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.5) (2 days ago)
 - [phpstan/phpstan-symfony](https://github.com/phpstan/phpstan-symfony) - [2.1.3](https://github.com/phpstan/phpstan-symfony/releases/tag/2.1.3) (2 days ago)
 - [thecodingmachine/phpstan-safe-rule](https://github.com/thecodingmachine/phpstan-safe-rule) - [v1.5.0](https://github.com/thecodingmachine/phpstan-safe-rule/releases/tag/v1.5.0) (2 days ago)
-- [infection/infection](https://github.com/infection/infection) - [0.35.14](https://github.com/infection/infection/releases/tag/0.35.14) (2 days ago)
 - [nikic/PHP-Parser](https://github.com/nikic/PHP-Parser) - [v5.10.0](https://github.com/nikic/PHP-Parser/releases/tag/v5.10.0) (3 days ago)
-- [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) - [2.5.1](https://github.com/phpstan/phpdoc-parser/releases/tag/2.5.1) (3 days ago)
 - [kimai/kimai](https://github.com/kimai/kimai) - [2.74.0](https://github.com/kimai/kimai/releases/tag/2.74.0) (3 days ago)
 - [zizmorcore/zizmor-action](https://github.com/zizmorcore/zizmor-action) - [v0.10.0-rc1](https://github.com/zizmorcore/zizmor-action/releases/tag/v0.10.0-rc1) (4 days ago)
