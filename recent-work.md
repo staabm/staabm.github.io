@@ -59,13 +59,13 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [larastan/larastan](https://github.com/larastan/larastan) - [v3.16.0](https://github.com/larastan/larastan/releases/tag/v3.16.0) (today)
+- [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - [0.1.3](https://github.com/shipmonk-rnd/turbocov/releases/tag/0.1.3) (today)
+- [grokability/snipe-it](https://github.com/grokability/snipe-it) - [v8.8.6](https://github.com/grokability/snipe-it/releases/tag/v8.8.6) (today)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.1](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.1) (today)
+- [phpstan/phpstan](https://github.com/phpstan/phpstan) - [2.4.0](https://github.com/phpstan/phpstan/releases/tag/2.4.0) (today)
 - [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) - [2.4.0](https://github.com/phpstan/turbo-ext/releases/tag/2.4.0) (today)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [12.5.47](https://github.com/sebastianbergmann/phpunit/releases/tag/12.5.47) (today)
 - [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - [14.6.0](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.6.0) (today)
 - [akunzai/MageBridgeCore](https://github.com/akunzai/MageBridgeCore) - [3.1.3](https://github.com/akunzai/MageBridgeCore/releases/tag/3.1.3) (today)
 - [PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) - [v3.95.33](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) (1 day ago)
 - [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) - [2.6.1](https://github.com/phpstan/phpdoc-parser/releases/tag/2.6.1) (1 day ago)
-- [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.4](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.4) (1 day ago)
-- [phpstan/extension-installer](https://github.com/phpstan/extension-installer) - [1.4.4](https://github.com/phpstan/extension-installer/releases/tag/1.4.4) (1 day ago)
-- [phpstan/phpstan-beberlei-assert](https://github.com/phpstan/phpstan-beberlei-assert) - [2.0.3](https://github.com/phpstan/phpstan-beberlei-assert/releases/tag/2.0.3) (1 day ago)
-- [phpstan/phpstan-dibi](https://github.com/phpstan/phpstan-dibi) - [2.0.1](https://github.com/phpstan/phpstan-dibi/releases/tag/2.0.1) (1 day ago)
