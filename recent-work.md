@@ -59,6 +59,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.8](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.8) (today)
 - [JetBrains/phpstorm-stubs](https://github.com/JetBrains/phpstorm-stubs) - [v2026.3.1](https://github.com/JetBrains/phpstorm-stubs/releases/tag/v2026.3.1) (1 day ago)
 - [larastan/larastan](https://github.com/larastan/larastan) - [v3.16.0](https://github.com/larastan/larastan/releases/tag/v3.16.0) (1 day ago)
 - [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - [0.1.3](https://github.com/shipmonk-rnd/turbocov/releases/tag/0.1.3) (1 day ago)
@@ -68,4 +69,3 @@
 - [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) - [2.4.0](https://github.com/phpstan/turbo-ext/releases/tag/2.4.0) (1 day ago)
 - [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - [14.6.0](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.6.0) (1 day ago)
 - [akunzai/MageBridgeCore](https://github.com/akunzai/MageBridgeCore) - [3.1.3](https://github.com/akunzai/MageBridgeCore/releases/tag/3.1.3) (1 day ago)
-- [PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) - [v3.95.33](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) (2 days ago)
