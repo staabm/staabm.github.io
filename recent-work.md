@@ -59,6 +59,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.21.1](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.21.1) (today)
 - [paratestphp/paratest](https://github.com/paratestphp/paratest) - [v7.31.0](https://github.com/paratestphp/paratest/releases/tag/v7.31.0) (1 day ago)
 - [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.8](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.8) (1 day ago)
 - [JetBrains/phpstorm-stubs](https://github.com/JetBrains/phpstorm-stubs) - [v2026.3.1](https://github.com/JetBrains/phpstorm-stubs/releases/tag/v2026.3.1) (2 days ago)
@@ -68,4 +69,3 @@
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.1](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.1) (2 days ago)
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) - [2.4.0](https://github.com/phpstan/phpstan/releases/tag/2.4.0) (2 days ago)
 - [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) - [2.4.0](https://github.com/phpstan/turbo-ext/releases/tag/2.4.0) (2 days ago)
-- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - [14.6.0](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.6.0) (2 days ago)
