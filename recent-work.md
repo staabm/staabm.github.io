@@ -59,6 +59,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.6](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.6) (today)
+- [shipmonk-rnd/dead-code-detector](https://github.com/shipmonk-rnd/dead-code-detector) - [1.6.0](https://github.com/shipmonk-rnd/dead-code-detector/releases/tag/1.6.0) (today)
 - [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.20.0](https://github.com/symplify/phpstan-rules/releases/tag/14.20.0) (1 day ago)
 - [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.21.1](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.21.1) (1 day ago)
 - [paratestphp/paratest](https://github.com/paratestphp/paratest) - [v7.31.0](https://github.com/paratestphp/paratest/releases/tag/v7.31.0) (2 days ago)
@@ -67,5 +69,3 @@
 - [larastan/larastan](https://github.com/larastan/larastan) - [v3.16.0](https://github.com/larastan/larastan/releases/tag/v3.16.0) (3 days ago)
 - [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - [0.1.3](https://github.com/shipmonk-rnd/turbocov/releases/tag/0.1.3) (3 days ago)
 - [grokability/snipe-it](https://github.com/grokability/snipe-it) - [v8.8.6](https://github.com/grokability/snipe-it/releases/tag/v8.8.6) (3 days ago)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.1](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.1) (3 days ago)
-- [phpstan/phpstan](https://github.com/phpstan/phpstan) - [2.4.0](https://github.com/phpstan/phpstan/releases/tag/2.4.0) (3 days ago)
