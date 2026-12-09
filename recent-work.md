@@ -3,12 +3,12 @@
 
 #### 💻 Check out what I'm currently working on
 
-- [phpstan/phpstan](https://github.com/phpstan/phpstan) (today)
-- [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (today)
-- [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (5 days ago)
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (5 days ago)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (5 days ago)
-- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
+- [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (1 day ago)
+- [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 day ago)
+- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (6 days ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (6 days ago)
+- [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (6 days ago)
 - [phpstan/phpstan-deprecation-rules](https://github.com/phpstan/phpstan-deprecation-rules) (1 week ago)
 - [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (2 weeks ago)
 - [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) (2 weeks ago)
@@ -40,13 +40,13 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Update phpstan-dba to fix build](https://github.com/phpstan/phpstan/pull/15984) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (today)
-- [Fix build](https://github.com/staabm/phpstan-dba/pull/837) on [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (today)
-- [Update fidry/cpu-core-counter](https://github.com/phpstan/phpstan-src/pull/7312) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
-- [Enable phpstan-phpunit](https://github.com/sebastianbergmann/phpunit/pull/7211) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (5 days ago)
-- [Fix PHPStan error](https://github.com/sebastianbergmann/phpunit/pull/7210) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (5 days ago)
-- [Don&#39;t ship `e2e/` in releases](https://github.com/phpstan/phpstan-phpunit/pull/378) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (5 days ago)
-- [GithubErrorFormatter supports identifiers, tips and `--fix`](https://github.com/phpstan/phpstan-src/pull/7292) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
+- [Update phpstan-dba to fix build](https://github.com/phpstan/phpstan/pull/15984) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 day ago)
+- [Fix build](https://github.com/staabm/phpstan-dba/pull/837) on [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (1 day ago)
+- [Update fidry/cpu-core-counter](https://github.com/phpstan/phpstan-src/pull/7312) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
+- [Enable phpstan-phpunit](https://github.com/sebastianbergmann/phpunit/pull/7211) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (6 days ago)
+- [Fix PHPStan error](https://github.com/sebastianbergmann/phpunit/pull/7210) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (6 days ago)
+- [Don&#39;t ship `e2e/` in releases](https://github.com/phpstan/phpstan-phpunit/pull/378) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (6 days ago)
+- [GithubErrorFormatter supports identifiers, tips and `--fix`](https://github.com/phpstan/phpstan-src/pull/7292) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 - [Turn test-classes final](https://github.com/sebastianbergmann/phpunit/pull/7200) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 week ago)
 - [Report deprecated `SORT_LOCALE_STRING` constant on PHP8.6&#43;](https://github.com/phpstan/phpstan-deprecation-rules/pull/222) on [phpstan/phpstan-deprecation-rules](https://github.com/phpstan/phpstan-deprecation-rules) (1 week ago)
 - [Support description after deprection version in PHPStorm stubs](https://github.com/phpstan/phpstan-src/pull/7276) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
@@ -59,13 +59,13 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.21.0](https://github.com/symplify/phpstan-rules/releases/tag/14.21.0) (today)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.2](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.2) (today)
-- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - [14.6.1](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.6.1) (today)
-- [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.7](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.7) (today)
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.10](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.10) (today)
-- [shipmonk-rnd/dead-code-detector](https://github.com/shipmonk-rnd/dead-code-detector) - [1.6.0](https://github.com/shipmonk-rnd/dead-code-detector/releases/tag/1.6.0) (1 day ago)
-- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.21.1](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.21.1) (2 days ago)
-- [paratestphp/paratest](https://github.com/paratestphp/paratest) - [v7.31.0](https://github.com/paratestphp/paratest/releases/tag/v7.31.0) (3 days ago)
-- [JetBrains/phpstorm-stubs](https://github.com/JetBrains/phpstorm-stubs) - [v2026.3.1](https://github.com/JetBrains/phpstorm-stubs/releases/tag/v2026.3.1) (4 days ago)
-- [larastan/larastan](https://github.com/larastan/larastan) - [v3.16.0](https://github.com/larastan/larastan/releases/tag/v3.16.0) (4 days ago)
+- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.21.0](https://github.com/symplify/phpstan-rules/releases/tag/14.21.0) (1 day ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.2](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.2) (1 day ago)
+- [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.7](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.7) (1 day ago)
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.10](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.10) (1 day ago)
+- [shipmonk-rnd/dead-code-detector](https://github.com/shipmonk-rnd/dead-code-detector) - [1.6.0](https://github.com/shipmonk-rnd/dead-code-detector/releases/tag/1.6.0) (2 days ago)
+- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.21.1](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.21.1) (3 days ago)
+- [paratestphp/paratest](https://github.com/paratestphp/paratest) - [v7.31.0](https://github.com/paratestphp/paratest/releases/tag/v7.31.0) (4 days ago)
+- [JetBrains/phpstorm-stubs](https://github.com/JetBrains/phpstorm-stubs) - [v2026.3.1](https://github.com/JetBrains/phpstorm-stubs/releases/tag/v2026.3.1) (5 days ago)
+- [larastan/larastan](https://github.com/larastan/larastan) - [v3.16.0](https://github.com/larastan/larastan/releases/tag/v3.16.0) (5 days ago)
+- [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - [0.1.3](https://github.com/shipmonk-rnd/turbocov/releases/tag/0.1.3) (5 days ago)
