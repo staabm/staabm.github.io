@@ -40,6 +40,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Fix the type of the connection received by the Connection::transactional() callback (#791)](https://github.com/phpstan/phpstan-doctrine/pull/836) on [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) (today)
 - [Update phpstan-dba to fix build](https://github.com/phpstan/phpstan/pull/15984) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 day ago)
 - [Fix build](https://github.com/staabm/phpstan-dba/pull/837) on [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (1 day ago)
 - [Update fidry/cpu-core-counter](https://github.com/phpstan/phpstan-src/pull/7312) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
@@ -54,18 +55,17 @@
 - [Assert recorded event is not null before accessing telemetry](https://github.com/sebastianbergmann/phpunit/pull/7197) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 week ago)
 - [Assert comparison failure is not null before accessing its values](https://github.com/sebastianbergmann/phpunit/pull/7196) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 week ago)
 - [remove phpstan/extension-installer; install phpstan-phpunit for analysis of `tests/unit/`](https://github.com/sebastianbergmann/phpunit/pull/7195) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 week ago)
-- [Fix &#34;Cannot call method toString() on SebastianBergmann\Comparator\CorisonFailure|null.&#34;](https://github.com/sebastianbergmann/phpunit/pull/7194) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 week ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
-- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.21.0](https://github.com/symplify/phpstan-rules/releases/tag/14.21.0) (1 day ago)
+- [composer/composer](https://github.com/composer/composer) - [2.11.4](https://github.com/composer/composer/releases/tag/2.11.4) (today)
+- [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.8](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.8) (today)
+- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.21.1](https://github.com/symplify/phpstan-rules/releases/tag/14.21.1) (today)
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.2](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.2) (1 day ago)
-- [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.7](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.7) (1 day ago)
 - [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.10](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.10) (1 day ago)
 - [shipmonk-rnd/dead-code-detector](https://github.com/shipmonk-rnd/dead-code-detector) - [1.6.0](https://github.com/shipmonk-rnd/dead-code-detector/releases/tag/1.6.0) (2 days ago)
 - [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.21.1](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.21.1) (3 days ago)
 - [paratestphp/paratest](https://github.com/paratestphp/paratest) - [v7.31.0](https://github.com/paratestphp/paratest/releases/tag/v7.31.0) (4 days ago)
 - [JetBrains/phpstorm-stubs](https://github.com/JetBrains/phpstorm-stubs) - [v2026.3.1](https://github.com/JetBrains/phpstorm-stubs/releases/tag/v2026.3.1) (5 days ago)
 - [larastan/larastan](https://github.com/larastan/larastan) - [v3.16.0](https://github.com/larastan/larastan/releases/tag/v3.16.0) (5 days ago)
-- [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - [0.1.3](https://github.com/shipmonk-rnd/turbocov/releases/tag/0.1.3) (5 days ago)
