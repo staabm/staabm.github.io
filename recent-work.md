@@ -40,6 +40,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Speedup a few NodeVisitors](https://github.com/phpstan/phpstan-src/pull/7396) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
 - [Fix the type of the connection received by the Connection::transactional() callback (#791)](https://github.com/phpstan/phpstan-doctrine/pull/836) on [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) (2 days ago)
 - [Update phpstan-dba to fix build](https://github.com/phpstan/phpstan/pull/15984) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (3 days ago)
 - [Fix build](https://github.com/staabm/phpstan-dba/pull/837) on [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (3 days ago)
@@ -54,17 +55,16 @@
 - [Report deprecated MB_ONIGURUMA_VERSION constant on PHP8.6&#43;](https://github.com/phpstan/phpstan-deprecation-rules/pull/221) on [phpstan/phpstan-deprecation-rules](https://github.com/phpstan/phpstan-deprecation-rules) (1 week ago)
 - [Assert recorded event is not null before accessing telemetry](https://github.com/sebastianbergmann/phpunit/pull/7197) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 week ago)
 - [Assert comparison failure is not null before accessing its values](https://github.com/sebastianbergmann/phpunit/pull/7196) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 week ago)
-- [remove phpstan/extension-installer; install phpstan-phpunit for analysis of `tests/unit/`](https://github.com/sebastianbergmann/phpunit/pull/7195) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 week ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.11](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.11) (today)
 - [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.9](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.9) (1 day ago)
 - [lesstif/php-JiraCloud-RESTAPI](https://github.com/lesstif/php-JiraCloud-RESTAPI) - [1.12.0](https://github.com/lesstif/php-JiraCloud-RESTAPI/releases/tag/1.12.0) (1 day ago)
 - [composer/composer](https://github.com/composer/composer) - [2.11.4](https://github.com/composer/composer/releases/tag/2.11.4) (2 days ago)
 - [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.21.1](https://github.com/symplify/phpstan-rules/releases/tag/14.21.1) (2 days ago)
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.2](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.2) (3 days ago)
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.10](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.10) (3 days ago)
 - [shipmonk-rnd/dead-code-detector](https://github.com/shipmonk-rnd/dead-code-detector) - [1.6.0](https://github.com/shipmonk-rnd/dead-code-detector/releases/tag/1.6.0) (4 days ago)
 - [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.21.1](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.21.1) (5 days ago)
 - [JetBrains/phpstorm-stubs](https://github.com/JetBrains/phpstorm-stubs) - [v2026.3.1](https://github.com/JetBrains/phpstorm-stubs/releases/tag/v2026.3.1) (1 week ago)
