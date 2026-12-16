@@ -40,6 +40,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Test PHPStan type narrowing via assert* methods](https://github.com/sebastianbergmann/phpunit/pull/7255) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (today)
 - [Check constant string arguments in one helper](https://github.com/phpstan/phpstan-src/pull/7439) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (3 days ago)
 - [Use clone in &#39;with*&#39;-methods to ease reading what actually changes and future maintenance](https://github.com/phpstan/phpstan-src/pull/7435) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (3 days ago)
 - [Optimize dependency sorting in ResultCacheManager](https://github.com/phpstan/phpstan-src/pull/7433) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (3 days ago)
@@ -54,11 +55,12 @@
 - [Fix PHPStan error](https://github.com/sebastianbergmann/phpunit/pull/7210) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 week ago)
 - [Don&#39;t ship `e2e/` in releases](https://github.com/phpstan/phpstan-phpunit/pull/378) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 week ago)
 - [GithubErrorFormatter supports identifiers, tips and `--fix`](https://github.com/phpstan/phpstan-src/pull/7292) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (2 weeks ago)
-- [Turn test-classes final](https://github.com/sebastianbergmann/phpunit/pull/7200) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 weeks ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
+- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.0](https://github.com/symplify/phpstan-rules/releases/tag/14.22.0) (today)
+- [shipmonk-rnd/dead-code-detector](https://github.com/shipmonk-rnd/dead-code-detector) - [1.6.1](https://github.com/shipmonk-rnd/dead-code-detector/releases/tag/1.6.1) (today)
 - [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - [0.2.0](https://github.com/shipmonk-rnd/turbocov/releases/tag/0.2.0) (today)
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.4](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4) (today)
 - [kimai/kimai](https://github.com/kimai/kimai) - [2.75.0](https://github.com/kimai/kimai/releases/tag/2.75.0) (2 days ago)
@@ -67,5 +69,3 @@
 - [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.18.0](https://github.com/Leantime/leantime/releases/tag/v3.18.0) (3 days ago)
 - [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.22.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.22.0) (4 days ago)
 - [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.11](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.11) (5 days ago)
-- [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.9](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.9) (6 days ago)
-- [lesstif/php-JiraCloud-RESTAPI](https://github.com/lesstif/php-JiraCloud-RESTAPI) - [1.12.0](https://github.com/lesstif/php-JiraCloud-RESTAPI/releases/tag/1.12.0) (6 days ago)
