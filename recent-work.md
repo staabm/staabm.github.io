@@ -40,6 +40,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Speed up the CI setup](https://github.com/redaxo/core/pull/6884) on [redaxo/core](https://github.com/redaxo/core) (today)
 - [Test PHPStan type narrowing via assert* methods](https://github.com/sebastianbergmann/phpunit/pull/7255) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 day ago)
 - [Check constant string arguments in one helper](https://github.com/phpstan/phpstan-src/pull/7439) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
 - [Use clone in &#39;with*&#39;-methods to ease reading what actually changes and future maintenance](https://github.com/phpstan/phpstan-src/pull/7435) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
@@ -54,7 +55,6 @@
 - [Enable phpstan-phpunit](https://github.com/sebastianbergmann/phpunit/pull/7211) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 weeks ago)
 - [Fix PHPStan error](https://github.com/sebastianbergmann/phpunit/pull/7210) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 weeks ago)
 - [Don&#39;t ship `e2e/` in releases](https://github.com/phpstan/phpstan-phpunit/pull/378) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 weeks ago)
-- [GithubErrorFormatter supports identifiers, tips and `--fix`](https://github.com/phpstan/phpstan-src/pull/7292) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (2 weeks ago)
 
 
 #### 🔭 Latest releases I've contributed to
