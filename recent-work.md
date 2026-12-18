@@ -3,8 +3,8 @@
 
 #### 💻 Check out what I'm currently working on
 
-- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
-- [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (5 days ago)
+- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
+- [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (6 days ago)
 - [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (1 week ago)
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 week ago)
 - [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (2 weeks ago)
@@ -40,14 +40,14 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Speed up the CI setup](https://github.com/redaxo/core/pull/6884) on [redaxo/core](https://github.com/redaxo/core) (today)
-- [Test PHPStan type narrowing via assert* methods](https://github.com/sebastianbergmann/phpunit/pull/7255) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 day ago)
-- [Check constant string arguments in one helper](https://github.com/phpstan/phpstan-src/pull/7439) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
-- [Use clone in &#39;with*&#39;-methods to ease reading what actually changes and future maintenance](https://github.com/phpstan/phpstan-src/pull/7435) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
-- [Optimize dependency sorting in ResultCacheManager](https://github.com/phpstan/phpstan-src/pull/7433) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
-- [Optimize dependency sorting in ResultCacheManager](https://github.com/phpstan/phpstan-src/pull/7432) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
-- [fix build](https://github.com/phpstan/phpdoc-parser/pull/363) on [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (5 days ago)
-- [Speedup a few NodeVisitors](https://github.com/phpstan/phpstan-src/pull/7396) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
+- [Speed up the CI setup](https://github.com/redaxo/core/pull/6884) on [redaxo/core](https://github.com/redaxo/core) (1 day ago)
+- [Test PHPStan type narrowing via assert* methods](https://github.com/sebastianbergmann/phpunit/pull/7255) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 days ago)
+- [Check constant string arguments in one helper](https://github.com/phpstan/phpstan-src/pull/7439) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
+- [Use clone in &#39;with*&#39;-methods to ease reading what actually changes and future maintenance](https://github.com/phpstan/phpstan-src/pull/7435) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
+- [Optimize dependency sorting in ResultCacheManager](https://github.com/phpstan/phpstan-src/pull/7433) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
+- [Optimize dependency sorting in ResultCacheManager](https://github.com/phpstan/phpstan-src/pull/7432) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
+- [fix build](https://github.com/phpstan/phpdoc-parser/pull/363) on [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (6 days ago)
+- [Speedup a few NodeVisitors](https://github.com/phpstan/phpstan-src/pull/7396) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 - [Fix the type of the connection received by the Connection::transactional() callback (#791)](https://github.com/phpstan/phpstan-doctrine/pull/836) on [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) (1 week ago)
 - [Update phpstan-dba to fix build](https://github.com/phpstan/phpstan/pull/15984) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 week ago)
 - [Fix build](https://github.com/staabm/phpstan-dba/pull/837) on [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (1 week ago)
@@ -59,13 +59,13 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.0](https://github.com/symplify/phpstan-rules/releases/tag/14.22.0) (1 day ago)
-- [shipmonk-rnd/dead-code-detector](https://github.com/shipmonk-rnd/dead-code-detector) - [1.6.1](https://github.com/shipmonk-rnd/dead-code-detector/releases/tag/1.6.1) (1 day ago)
-- [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - [0.2.0](https://github.com/shipmonk-rnd/turbocov/releases/tag/0.2.0) (1 day ago)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.4](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4) (1 day ago)
-- [kimai/kimai](https://github.com/kimai/kimai) - [2.75.0](https://github.com/kimai/kimai/releases/tag/2.75.0) (3 days ago)
-- [ticgal/actualtime](https://github.com/ticgal/actualtime) - [5.0.1](https://github.com/ticgal/actualtime/releases/tag/5.0.1) (3 days ago)
-- [infection/infection](https://github.com/infection/infection) - [0.35.16](https://github.com/infection/infection/releases/tag/0.35.16) (4 days ago)
-- [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.18.0](https://github.com/Leantime/leantime/releases/tag/v3.18.0) (4 days ago)
-- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.22.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.22.0) (5 days ago)
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) - [2.1.11](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.11) (6 days ago)
+- [kimai/kimai](https://github.com/kimai/kimai) - [2.76.0](https://github.com/kimai/kimai/releases/tag/2.76.0) (1 day ago)
+- [php/php-src](https://github.com/php/php-src) - [php-8.5.14](https://github.com/php/php-src/releases/tag/php-8.5.14) (1 day ago)
+- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.0](https://github.com/symplify/phpstan-rules/releases/tag/14.22.0) (2 days ago)
+- [shipmonk-rnd/dead-code-detector](https://github.com/shipmonk-rnd/dead-code-detector) - [1.6.1](https://github.com/shipmonk-rnd/dead-code-detector/releases/tag/1.6.1) (2 days ago)
+- [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - [0.2.0](https://github.com/shipmonk-rnd/turbocov/releases/tag/0.2.0) (2 days ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.4](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4) (2 days ago)
+- [ticgal/actualtime](https://github.com/ticgal/actualtime) - [5.0.1](https://github.com/ticgal/actualtime/releases/tag/5.0.1) (4 days ago)
+- [infection/infection](https://github.com/infection/infection) - [0.35.16](https://github.com/infection/infection/releases/tag/0.35.16) (5 days ago)
+- [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.18.0](https://github.com/Leantime/leantime/releases/tag/v3.18.0) (5 days ago)
+- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.22.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.22.0) (6 days ago)
