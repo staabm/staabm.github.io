@@ -3,16 +3,16 @@
 
 #### 💻 Check out what I'm currently working on
 
+- [redaxo/core](https://github.com/redaxo/core) (today)
 - [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
 - [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (6 days ago)
 - [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (1 week ago)
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 week ago)
 - [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (2 weeks ago)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 weeks ago)
 - [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 weeks ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 weeks ago)
 - [phpstan/phpstan-deprecation-rules](https://github.com/phpstan/phpstan-deprecation-rules) (2 weeks ago)
 - [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (3 weeks ago)
-- [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) (3 weeks ago)
 
 
 #### 📜 My recent blog posts
@@ -40,7 +40,12 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Speed up the CI setup](https://github.com/redaxo/core/pull/6884) on [redaxo/core](https://github.com/redaxo/core) (1 day ago)
+- [Setup PHPStan](https://github.com/staabm/password_exposed/pull/14) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (today)
+- [Fall back to the system CA bundle on any Throwable from Certainty](https://github.com/staabm/password_exposed/pull/13) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (today)
+- [Make HIBP range response parsing robust against line endings and malformed lines](https://github.com/staabm/password_exposed/pull/12) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (today)
+- [Support symfony 8.x](https://github.com/staabm/password_exposed/pull/11) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (today)
+- [Cover PHP 8.3-8.6 in CI](https://github.com/staabm/password_exposed/pull/10) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (today)
+- [ci: speed up the CI setup](https://github.com/redaxo/core/pull/6884) on [redaxo/core](https://github.com/redaxo/core) (1 day ago)
 - [Test PHPStan type narrowing via assert* methods](https://github.com/sebastianbergmann/phpunit/pull/7255) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 days ago)
 - [Check constant string arguments in one helper](https://github.com/phpstan/phpstan-src/pull/7439) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
 - [Use clone in &#39;with*&#39;-methods to ease reading what actually changes and future maintenance](https://github.com/phpstan/phpstan-src/pull/7435) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
@@ -50,11 +55,6 @@
 - [Speedup a few NodeVisitors](https://github.com/phpstan/phpstan-src/pull/7396) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 - [Fix the type of the connection received by the Connection::transactional() callback (#791)](https://github.com/phpstan/phpstan-doctrine/pull/836) on [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) (1 week ago)
 - [Update phpstan-dba to fix build](https://github.com/phpstan/phpstan/pull/15984) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 week ago)
-- [Fix build](https://github.com/staabm/phpstan-dba/pull/837) on [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (1 week ago)
-- [Update fidry/cpu-core-counter](https://github.com/phpstan/phpstan-src/pull/7312) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (2 weeks ago)
-- [Enable phpstan-phpunit](https://github.com/sebastianbergmann/phpunit/pull/7211) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 weeks ago)
-- [Fix PHPStan error](https://github.com/sebastianbergmann/phpunit/pull/7210) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 weeks ago)
-- [Don&#39;t ship `e2e/` in releases](https://github.com/phpstan/phpstan-phpunit/pull/378) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 weeks ago)
 
 
 #### 🔭 Latest releases I've contributed to
