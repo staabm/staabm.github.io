@@ -3,13 +3,13 @@
 
 #### 💻 Check out what I'm currently working on
 
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (today)
 - [redaxo/core](https://github.com/redaxo/core) (1 day ago)
 - [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
 - [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (1 week ago)
 - [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (1 week ago)
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 week ago)
 - [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (2 weeks ago)
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 weeks ago)
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 weeks ago)
 - [phpstan/phpstan-deprecation-rules](https://github.com/phpstan/phpstan-deprecation-rules) (2 weeks ago)
 - [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (3 weeks ago)
@@ -40,6 +40,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Revert &#34;Fix build (#393)&#34;](https://github.com/phpstan/phpstan-phpunit/pull/394) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (today)
+- [Fix build](https://github.com/phpstan/phpstan-phpunit/pull/393) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (today)
 - [Setup PHPStan](https://github.com/staabm/password_exposed/pull/14) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (1 day ago)
 - [Fall back to the system CA bundle on any Throwable from Certainty](https://github.com/staabm/password_exposed/pull/13) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (1 day ago)
 - [Make HIBP range response parsing robust against line endings and malformed lines](https://github.com/staabm/password_exposed/pull/12) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (1 day ago)
@@ -53,12 +55,11 @@
 - [Optimize dependency sorting in ResultCacheManager](https://github.com/phpstan/phpstan-src/pull/7432) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
 - [fix build](https://github.com/phpstan/phpdoc-parser/pull/363) on [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (1 week ago)
 - [Speedup a few NodeVisitors](https://github.com/phpstan/phpstan-src/pull/7396) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
-- [Fix the type of the connection received by the Connection::transactional() callback (#791)](https://github.com/phpstan/phpstan-doctrine/pull/836) on [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) (1 week ago)
-- [Update phpstan-dba to fix build](https://github.com/phpstan/phpstan/pull/15984) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 week ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
+- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.24.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.24.0) (today)
 - [kimai/kimai](https://github.com/kimai/kimai) - [2.76.0](https://github.com/kimai/kimai/releases/tag/2.76.0) (2 days ago)
 - [php/php-src](https://github.com/php/php-src) - [php-8.5.14](https://github.com/php/php-src/releases/tag/php-8.5.14) (2 days ago)
 - [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.0](https://github.com/symplify/phpstan-rules/releases/tag/14.22.0) (3 days ago)
@@ -68,4 +69,3 @@
 - [ticgal/actualtime](https://github.com/ticgal/actualtime) - [5.0.1](https://github.com/ticgal/actualtime/releases/tag/5.0.1) (5 days ago)
 - [infection/infection](https://github.com/infection/infection) - [0.35.16](https://github.com/infection/infection/releases/tag/0.35.16) (6 days ago)
 - [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.18.0](https://github.com/Leantime/leantime/releases/tag/v3.18.0) (6 days ago)
-- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.22.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.22.0) (1 week ago)
