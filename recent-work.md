@@ -40,6 +40,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Fix `AnalyserIntegrationTest::testBug16052` on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7492) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
 - [Revert &#34;Fix build (#393)&#34;](https://github.com/phpstan/phpstan-phpunit/pull/394) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
 - [Fix build](https://github.com/phpstan/phpstan-phpunit/pull/393) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
 - [Setup PHPStan](https://github.com/staabm/password_exposed/pull/14) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (2 days ago)
@@ -54,7 +55,6 @@
 - [Optimize dependency sorting in ResultCacheManager](https://github.com/phpstan/phpstan-src/pull/7433) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 - [Optimize dependency sorting in ResultCacheManager](https://github.com/phpstan/phpstan-src/pull/7432) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 - [fix build](https://github.com/phpstan/phpdoc-parser/pull/363) on [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (1 week ago)
-- [Speedup a few NodeVisitors](https://github.com/phpstan/phpstan-src/pull/7396) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 
 
 #### 🔭 Latest releases I've contributed to
