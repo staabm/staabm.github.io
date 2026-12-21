@@ -3,9 +3,9 @@
 
 #### 💻 Check out what I'm currently working on
 
-- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
-- [redaxo/core](https://github.com/redaxo/core) (2 days ago)
+- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 day ago)
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 days ago)
+- [redaxo/core](https://github.com/redaxo/core) (3 days ago)
 - [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (1 week ago)
 - [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (1 week ago)
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 week ago)
@@ -18,7 +18,7 @@
 #### 📜 My recent blog posts
 
 - [Automate the process to find a regression commit](https://staabm.github.io/2026/02/07/git-bisect-run.html) (10 months ago)
-- [PHPStan on steroids](https://staabm.github.io/2026/01/25/phpstan-on-steroids.html) (10 months ago)
+- [PHPStan on steroids](https://staabm.github.io/2026/01/25/phpstan-on-steroids.html) (11 months ago)
 - [Speedup PHPUnit code coverage generation](https://staabm.github.io/2025/11/26/speedup-phpunit-code-coverage.html) (1 year ago)
 - [New and noteworthy: PHPStan and PHPUnit integration](https://staabm.github.io/2025/11/15/phpstan-validates-phpunit-data-provider.html) (1 year ago)
 - [Mutation testing with Infection in PHP](https://staabm.github.io/2025/08/01/infection-php-mutation-testing.html) (1 year ago)
@@ -40,32 +40,32 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Fix `AnalyserIntegrationTest::testBug16052` on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7492) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
-- [Revert &#34;Fix build (#393)&#34;](https://github.com/phpstan/phpstan-phpunit/pull/394) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
-- [Fix build](https://github.com/phpstan/phpstan-phpunit/pull/393) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
-- [Setup PHPStan](https://github.com/staabm/password_exposed/pull/14) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (2 days ago)
-- [Fall back to the system CA bundle on any Throwable from Certainty](https://github.com/staabm/password_exposed/pull/13) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (2 days ago)
-- [Make HIBP range response parsing robust against line endings and malformed lines](https://github.com/staabm/password_exposed/pull/12) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (2 days ago)
-- [Support symfony 8.x](https://github.com/staabm/password_exposed/pull/11) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (2 days ago)
-- [Cover PHP 8.3-8.6 in CI](https://github.com/staabm/password_exposed/pull/10) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (2 days ago)
-- [ci: speed up the CI setup](https://github.com/redaxo/core/pull/6884) on [redaxo/core](https://github.com/redaxo/core) (3 days ago)
-- [Test PHPStan type narrowing via assert* methods](https://github.com/sebastianbergmann/phpunit/pull/7255) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (4 days ago)
+- [Bleeding edge: More precise `debug_backtrace()` parameter types](https://github.com/phpstan/phpstan-src/pull/7495) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 day ago)
+- [Fix `AnalyserIntegrationTest::testBug16052` on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7492) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 day ago)
+- [Revert &#34;Fix build (#393)&#34;](https://github.com/phpstan/phpstan-phpunit/pull/394) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 days ago)
+- [Fix build](https://github.com/phpstan/phpstan-phpunit/pull/393) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 days ago)
+- [Setup PHPStan](https://github.com/staabm/password_exposed/pull/14) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (3 days ago)
+- [Fall back to the system CA bundle on any Throwable from Certainty](https://github.com/staabm/password_exposed/pull/13) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (3 days ago)
+- [Make HIBP range response parsing robust against line endings and malformed lines](https://github.com/staabm/password_exposed/pull/12) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (3 days ago)
+- [Support symfony 8.x](https://github.com/staabm/password_exposed/pull/11) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (3 days ago)
+- [Cover PHP 8.3-8.6 in CI](https://github.com/staabm/password_exposed/pull/10) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (3 days ago)
+- [ci: speed up the CI setup](https://github.com/redaxo/core/pull/6884) on [redaxo/core](https://github.com/redaxo/core) (4 days ago)
+- [Test PHPStan type narrowing via assert* methods](https://github.com/sebastianbergmann/phpunit/pull/7255) on [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (5 days ago)
 - [Check constant string arguments in one helper](https://github.com/phpstan/phpstan-src/pull/7439) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 - [Use clone in &#39;with*&#39;-methods to ease reading what actually changes and future maintenance](https://github.com/phpstan/phpstan-src/pull/7435) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 - [Optimize dependency sorting in ResultCacheManager](https://github.com/phpstan/phpstan-src/pull/7433) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 - [Optimize dependency sorting in ResultCacheManager](https://github.com/phpstan/phpstan-src/pull/7432) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
-- [fix build](https://github.com/phpstan/phpdoc-parser/pull/363) on [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (1 week ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
-- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.24.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.24.0) (1 day ago)
-- [kimai/kimai](https://github.com/kimai/kimai) - [2.76.0](https://github.com/kimai/kimai/releases/tag/2.76.0) (3 days ago)
-- [php/php-src](https://github.com/php/php-src) - [php-8.5.14](https://github.com/php/php-src/releases/tag/php-8.5.14) (3 days ago)
-- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.0](https://github.com/symplify/phpstan-rules/releases/tag/14.22.0) (4 days ago)
-- [shipmonk-rnd/dead-code-detector](https://github.com/shipmonk-rnd/dead-code-detector) - [1.6.1](https://github.com/shipmonk-rnd/dead-code-detector/releases/tag/1.6.1) (4 days ago)
-- [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - [0.2.0](https://github.com/shipmonk-rnd/turbocov/releases/tag/0.2.0) (4 days ago)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.4](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4) (4 days ago)
-- [ticgal/actualtime](https://github.com/ticgal/actualtime) - [5.0.1](https://github.com/ticgal/actualtime/releases/tag/5.0.1) (6 days ago)
+- [kimai/kimai](https://github.com/kimai/kimai) - [2.77.0](https://github.com/kimai/kimai/releases/tag/2.77.0) (1 day ago)
+- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.24.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.24.0) (2 days ago)
+- [php/php-src](https://github.com/php/php-src) - [php-8.5.14](https://github.com/php/php-src/releases/tag/php-8.5.14) (4 days ago)
+- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.0](https://github.com/symplify/phpstan-rules/releases/tag/14.22.0) (5 days ago)
+- [shipmonk-rnd/dead-code-detector](https://github.com/shipmonk-rnd/dead-code-detector) - [1.6.1](https://github.com/shipmonk-rnd/dead-code-detector/releases/tag/1.6.1) (5 days ago)
+- [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - [0.2.0](https://github.com/shipmonk-rnd/turbocov/releases/tag/0.2.0) (5 days ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.4](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4) (5 days ago)
+- [ticgal/actualtime](https://github.com/ticgal/actualtime) - [5.0.1](https://github.com/ticgal/actualtime/releases/tag/5.0.1) (1 week ago)
 - [infection/infection](https://github.com/infection/infection) - [0.35.16](https://github.com/infection/infection/releases/tag/0.35.16) (1 week ago)
 - [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.18.0](https://github.com/Leantime/leantime/releases/tag/v3.18.0) (1 week ago)
