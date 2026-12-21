@@ -59,6 +59,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [staabm/side-effects-detector](https://github.com/staabm/side-effects-detector) - [1.0.6](https://github.com/staabm/side-effects-detector/releases/tag/1.0.6) (today)
 - [kimai/kimai](https://github.com/kimai/kimai) - [2.77.0](https://github.com/kimai/kimai/releases/tag/2.77.0) (1 day ago)
 - [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [0.24.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/0.24.0) (2 days ago)
 - [php/php-src](https://github.com/php/php-src) - [php-8.5.14](https://github.com/php/php-src/releases/tag/php-8.5.14) (4 days ago)
@@ -68,4 +69,3 @@
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.4](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4) (5 days ago)
 - [ticgal/actualtime](https://github.com/ticgal/actualtime) - [5.0.1](https://github.com/ticgal/actualtime/releases/tag/5.0.1) (1 week ago)
 - [infection/infection](https://github.com/infection/infection) - [0.35.16](https://github.com/infection/infection/releases/tag/0.35.16) (1 week ago)
-- [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.18.0](https://github.com/Leantime/leantime/releases/tag/v3.18.0) (1 week ago)
