@@ -59,13 +59,13 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [phpstan/phpstan](https://github.com/phpstan/phpstan) - [2.4.1](https://github.com/phpstan/phpstan/releases/tag/2.4.1) (today)
+- [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) - [2.4.1](https://github.com/phpstan/turbo-ext/releases/tag/2.4.1) (today)
+- [grokability/snipe-it](https://github.com/grokability/snipe-it) - [v8.8.7](https://github.com/grokability/snipe-it/releases/tag/v8.8.7) (today)
+- [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.10](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.10) (today)
 - [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.1](https://github.com/symplify/phpstan-rules/releases/tag/14.22.1) (today)
 - [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [1.0.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/1.0.0) (today)
 - [staabm/side-effects-detector](https://github.com/staabm/side-effects-detector) - [1.0.6](https://github.com/staabm/side-effects-detector/releases/tag/1.0.6) (today)
 - [kimai/kimai](https://github.com/kimai/kimai) - [2.77.0](https://github.com/kimai/kimai/releases/tag/2.77.0) (1 day ago)
 - [php/php-src](https://github.com/php/php-src) - [php-8.5.14](https://github.com/php/php-src/releases/tag/php-8.5.14) (4 days ago)
 - [shipmonk-rnd/dead-code-detector](https://github.com/shipmonk-rnd/dead-code-detector) - [1.6.1](https://github.com/shipmonk-rnd/dead-code-detector/releases/tag/1.6.1) (5 days ago)
-- [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - [0.2.0](https://github.com/shipmonk-rnd/turbocov/releases/tag/0.2.0) (5 days ago)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.4](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4) (5 days ago)
-- [ticgal/actualtime](https://github.com/ticgal/actualtime) - [5.0.1](https://github.com/ticgal/actualtime/releases/tag/5.0.1) (1 week ago)
-- [infection/infection](https://github.com/infection/infection) - [0.35.16](https://github.com/infection/infection/releases/tag/0.35.16) (1 week ago)
