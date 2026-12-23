@@ -3,8 +3,8 @@
 
 #### 💻 Check out what I'm currently working on
 
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (today)
 - [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 day ago)
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 days ago)
 - [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (3 days ago)
 - [redaxo/core](https://github.com/redaxo/core) (5 days ago)
 - [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (1 week ago)
@@ -40,6 +40,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Check `#[TestWith]` data against PHPUnit test method parameters](https://github.com/phpstan/phpstan-phpunit/pull/397) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (today)
 - [Invalidate TODO by version errors when the latest git tag changes](https://github.com/staabm/phpstan-todo-by/pull/222) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 day ago)
 - [ serve results from cache when backend response with errors or is not available](https://github.com/staabm/phpstan-todo-by/pull/221) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 day ago)
 - [Invalidate result-cache for files containing a TODO comment with url based on `todo_by.http.revalidateAfter` NEON setting](https://github.com/staabm/phpstan-todo-by/pull/220) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 day ago)
@@ -54,7 +55,6 @@
 - [Fall back to the system CA bundle on any Throwable from Certainty](https://github.com/staabm/password_exposed/pull/13) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (5 days ago)
 - [Make HIBP range response parsing robust against line endings and malformed lines](https://github.com/staabm/password_exposed/pull/12) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (5 days ago)
 - [Support symfony 8.x](https://github.com/staabm/password_exposed/pull/11) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (5 days ago)
-- [Cover PHP 8.3-8.6 in CI](https://github.com/staabm/password_exposed/pull/10) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (5 days ago)
 
 
 #### 🔭 Latest releases I've contributed to
