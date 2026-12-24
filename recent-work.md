@@ -40,6 +40,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Try running PHPUnit 14-dev](https://github.com/phpstan/phpstan-src/pull/7535) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
 - [Mergeable: suggest providing a minimal fork](https://github.com/phpstan/phpstan/pull/16095) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (today)
 - [Fix `parallel.processTimeout` does not end a stuck worker](https://github.com/phpstan/phpstan-src/pull/7530) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
 - [Check `#[TestWith]` data against PHPUnit test method parameters](https://github.com/phpstan/phpstan-phpunit/pull/397) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
@@ -54,11 +55,11 @@
 - [Revert &#34;Fix build (#393)&#34;](https://github.com/phpstan/phpstan-phpunit/pull/394) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (5 days ago)
 - [Fix build](https://github.com/phpstan/phpstan-phpunit/pull/393) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (5 days ago)
 - [Setup PHPStan](https://github.com/staabm/password_exposed/pull/14) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (6 days ago)
-- [Fall back to the system CA bundle on any Throwable from Certainty](https://github.com/staabm/password_exposed/pull/13) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (6 days ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
+- [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.19.0](https://github.com/Leantime/leantime/releases/tag/v3.19.0) (today)
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.5](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.5) (2 days ago)
 - [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) - [0.3.6](https://github.com/staabm/phpstan-todo-by/releases/tag/0.3.6) (2 days ago)
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) - [2.4.1](https://github.com/phpstan/phpstan/releases/tag/2.4.1) (3 days ago)
@@ -68,4 +69,3 @@
 - [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.1](https://github.com/symplify/phpstan-rules/releases/tag/14.22.1) (3 days ago)
 - [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [1.0.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/1.0.0) (3 days ago)
 - [staabm/side-effects-detector](https://github.com/staabm/side-effects-detector) - [1.0.6](https://github.com/staabm/side-effects-detector/releases/tag/1.0.6) (3 days ago)
-- [kimai/kimai](https://github.com/kimai/kimai) - [2.77.0](https://github.com/kimai/kimai/releases/tag/2.77.0) (4 days ago)
