@@ -3,13 +3,13 @@
 
 #### 💻 Check out what I'm currently working on
 
+- [phpstan/phpstan](https://github.com/phpstan/phpstan) (today)
 - [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
 - [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (2 days ago)
 - [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
 - [redaxo/core](https://github.com/redaxo/core) (6 days ago)
 - [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (1 week ago)
 - [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (2 weeks ago)
-- [phpstan/phpstan](https://github.com/phpstan/phpstan) (2 weeks ago)
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (3 weeks ago)
 - [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (3 weeks ago)
 - [phpstan/phpstan-deprecation-rules](https://github.com/phpstan/phpstan-deprecation-rules) (3 weeks ago)
@@ -40,6 +40,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Mergeable: suggest providing a minimal fork](https://github.com/phpstan/phpstan/pull/16095) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (today)
+- [Fix `parallel.processTimeout` does not end a stuck worker](https://github.com/phpstan/phpstan-src/pull/7530) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
 - [Check `#[TestWith]` data against PHPUnit test method parameters](https://github.com/phpstan/phpstan-phpunit/pull/397) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
 - [Invalidate TODO by version errors when the latest git tag changes](https://github.com/staabm/phpstan-todo-by/pull/222) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (2 days ago)
 - [ serve results from cache when backend response with errors or is not available](https://github.com/staabm/phpstan-todo-by/pull/221) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (2 days ago)
@@ -53,8 +55,6 @@
 - [Fix build](https://github.com/phpstan/phpstan-phpunit/pull/393) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (5 days ago)
 - [Setup PHPStan](https://github.com/staabm/password_exposed/pull/14) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (6 days ago)
 - [Fall back to the system CA bundle on any Throwable from Certainty](https://github.com/staabm/password_exposed/pull/13) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (6 days ago)
-- [Make HIBP range response parsing robust against line endings and malformed lines](https://github.com/staabm/password_exposed/pull/12) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (6 days ago)
-- [Support symfony 8.x](https://github.com/staabm/password_exposed/pull/11) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (6 days ago)
 
 
 #### 🔭 Latest releases I've contributed to
