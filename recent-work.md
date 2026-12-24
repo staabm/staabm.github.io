@@ -3,15 +3,15 @@
 
 #### 💻 Check out what I'm currently working on
 
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (today)
-- [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 day ago)
-- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (3 days ago)
-- [redaxo/core](https://github.com/redaxo/core) (5 days ago)
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
+- [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (2 days ago)
+- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
+- [redaxo/core](https://github.com/redaxo/core) (6 days ago)
 - [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (1 week ago)
 - [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (2 weeks ago)
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) (2 weeks ago)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (2 weeks ago)
-- [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (2 weeks ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (3 weeks ago)
+- [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (3 weeks ago)
 - [phpstan/phpstan-deprecation-rules](https://github.com/phpstan/phpstan-deprecation-rules) (3 weeks ago)
 
 
@@ -26,7 +26,7 @@
 
 #### ❤️ These awesome people [sponsor me](https://github.com/sponsors/staabm) (thank you!)
 
-- [pavel-rossinsky](https://github.com/pavel-rossinsky) (4 months ago)
+- [pavel-rossinsky](https://github.com/pavel-rossinsky) (5 months ago)
 - [saibotk](https://github.com/saibotk) (10 months ago)
 - [passbolt](https://github.com/passbolt) (1 year ago)
 - [packagist](https://github.com/packagist) (2 years ago)
@@ -40,32 +40,32 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Check `#[TestWith]` data against PHPUnit test method parameters](https://github.com/phpstan/phpstan-phpunit/pull/397) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (today)
-- [Invalidate TODO by version errors when the latest git tag changes](https://github.com/staabm/phpstan-todo-by/pull/222) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 day ago)
-- [ serve results from cache when backend response with errors or is not available](https://github.com/staabm/phpstan-todo-by/pull/221) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 day ago)
-- [Invalidate result-cache for files containing a TODO comment with url based on `todo_by.http.revalidateAfter` NEON setting](https://github.com/staabm/phpstan-todo-by/pull/220) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 day ago)
-- [Re-Analyze files automatically after TODO comments date expires](https://github.com/staabm/phpstan-todo-by/pull/219) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 day ago)
-- [JsonThrowOnErrorDynamicReturnTypeExtension: prevent unnecessary work](https://github.com/phpstan/phpstan-src/pull/7497) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (2 days ago)
-- [Fix runtime type-error when data-provider name is a string which php auto-casts to int](https://github.com/phpstan/phpstan-phpunit/pull/396) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 days ago)
-- [More precise `debug_backtrace()` return type](https://github.com/phpstan/phpstan-src/pull/7495) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (3 days ago)
-- [Fix `AnalyserIntegrationTest::testBug16052` on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7492) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (3 days ago)
-- [Revert &#34;Fix build (#393)&#34;](https://github.com/phpstan/phpstan-phpunit/pull/394) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (4 days ago)
-- [Fix build](https://github.com/phpstan/phpstan-phpunit/pull/393) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (4 days ago)
-- [Setup PHPStan](https://github.com/staabm/password_exposed/pull/14) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (5 days ago)
-- [Fall back to the system CA bundle on any Throwable from Certainty](https://github.com/staabm/password_exposed/pull/13) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (5 days ago)
-- [Make HIBP range response parsing robust against line endings and malformed lines](https://github.com/staabm/password_exposed/pull/12) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (5 days ago)
-- [Support symfony 8.x](https://github.com/staabm/password_exposed/pull/11) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (5 days ago)
+- [Check `#[TestWith]` data against PHPUnit test method parameters](https://github.com/phpstan/phpstan-phpunit/pull/397) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 day ago)
+- [Invalidate TODO by version errors when the latest git tag changes](https://github.com/staabm/phpstan-todo-by/pull/222) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (2 days ago)
+- [ serve results from cache when backend response with errors or is not available](https://github.com/staabm/phpstan-todo-by/pull/221) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (2 days ago)
+- [Invalidate result-cache for files containing a TODO comment with url based on `todo_by.http.revalidateAfter` NEON setting](https://github.com/staabm/phpstan-todo-by/pull/220) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (2 days ago)
+- [Re-Analyze files automatically after TODO comments date expires](https://github.com/staabm/phpstan-todo-by/pull/219) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (2 days ago)
+- [JsonThrowOnErrorDynamicReturnTypeExtension: prevent unnecessary work](https://github.com/phpstan/phpstan-src/pull/7497) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (3 days ago)
+- [Fix runtime type-error when data-provider name is a string which php auto-casts to int](https://github.com/phpstan/phpstan-phpunit/pull/396) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (3 days ago)
+- [More precise `debug_backtrace()` return type](https://github.com/phpstan/phpstan-src/pull/7495) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
+- [Fix `AnalyserIntegrationTest::testBug16052` on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7492) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
+- [Revert &#34;Fix build (#393)&#34;](https://github.com/phpstan/phpstan-phpunit/pull/394) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (5 days ago)
+- [Fix build](https://github.com/phpstan/phpstan-phpunit/pull/393) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (5 days ago)
+- [Setup PHPStan](https://github.com/staabm/password_exposed/pull/14) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (6 days ago)
+- [Fall back to the system CA bundle on any Throwable from Certainty](https://github.com/staabm/password_exposed/pull/13) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (6 days ago)
+- [Make HIBP range response parsing robust against line endings and malformed lines](https://github.com/staabm/password_exposed/pull/12) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (6 days ago)
+- [Support symfony 8.x](https://github.com/staabm/password_exposed/pull/11) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (6 days ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.5](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.5) (1 day ago)
-- [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) - [0.3.6](https://github.com/staabm/phpstan-todo-by/releases/tag/0.3.6) (1 day ago)
-- [phpstan/phpstan](https://github.com/phpstan/phpstan) - [2.4.1](https://github.com/phpstan/phpstan/releases/tag/2.4.1) (2 days ago)
-- [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) - [2.4.1](https://github.com/phpstan/turbo-ext/releases/tag/2.4.1) (2 days ago)
-- [grokability/snipe-it](https://github.com/grokability/snipe-it) - [v8.8.7](https://github.com/grokability/snipe-it/releases/tag/v8.8.7) (2 days ago)
-- [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.10](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.10) (2 days ago)
-- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.1](https://github.com/symplify/phpstan-rules/releases/tag/14.22.1) (2 days ago)
-- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [1.0.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/1.0.0) (2 days ago)
-- [staabm/side-effects-detector](https://github.com/staabm/side-effects-detector) - [1.0.6](https://github.com/staabm/side-effects-detector/releases/tag/1.0.6) (2 days ago)
-- [kimai/kimai](https://github.com/kimai/kimai) - [2.77.0](https://github.com/kimai/kimai/releases/tag/2.77.0) (3 days ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.5](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.5) (2 days ago)
+- [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) - [0.3.6](https://github.com/staabm/phpstan-todo-by/releases/tag/0.3.6) (2 days ago)
+- [phpstan/phpstan](https://github.com/phpstan/phpstan) - [2.4.1](https://github.com/phpstan/phpstan/releases/tag/2.4.1) (3 days ago)
+- [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) - [2.4.1](https://github.com/phpstan/turbo-ext/releases/tag/2.4.1) (3 days ago)
+- [grokability/snipe-it](https://github.com/grokability/snipe-it) - [v8.8.7](https://github.com/grokability/snipe-it/releases/tag/v8.8.7) (3 days ago)
+- [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.10](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.10) (3 days ago)
+- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.1](https://github.com/symplify/phpstan-rules/releases/tag/14.22.1) (3 days ago)
+- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [1.0.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/1.0.0) (3 days ago)
+- [staabm/side-effects-detector](https://github.com/staabm/side-effects-detector) - [1.0.6](https://github.com/staabm/side-effects-detector/releases/tag/1.0.6) (3 days ago)
+- [kimai/kimai](https://github.com/kimai/kimai) - [2.77.0](https://github.com/kimai/kimai/releases/tag/2.77.0) (4 days ago)
