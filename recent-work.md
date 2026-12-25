@@ -3,7 +3,7 @@
 
 #### 💻 Check out what I'm currently working on
 
-- [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 day ago)
+- [phpstan/phpstan](https://github.com/phpstan/phpstan) (today)
 - [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (2 days ago)
 - [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (3 days ago)
 - [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
@@ -40,6 +40,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Fix BetterReflectionProvider using ReflectionEnum on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7574) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
+- [Fix internal reflection adapter reporting enum cases as constants](https://github.com/phpstan/phpstan-src/pull/7573) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
 - [Try running PHPUnit 14-dev](https://github.com/phpstan/phpstan-src/pull/7535) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 day ago)
 - [Mergeable: suggest providing a minimal fork](https://github.com/phpstan/phpstan/pull/16095) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 day ago)
 - [Fix `parallel.processTimeout` does not end a stuck worker](https://github.com/phpstan/phpstan-src/pull/7530) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 day ago)
@@ -53,8 +55,6 @@
 - [More precise `debug_backtrace()` return type](https://github.com/phpstan/phpstan-src/pull/7495) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
 - [Fix `AnalyserIntegrationTest::testBug16052` on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7492) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
 - [Revert &#34;Fix build (#393)&#34;](https://github.com/phpstan/phpstan-phpunit/pull/394) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (6 days ago)
-- [Fix build](https://github.com/phpstan/phpstan-phpunit/pull/393) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (6 days ago)
-- [Setup PHPStan](https://github.com/staabm/password_exposed/pull/14) on [staabm/password_exposed](https://github.com/staabm/password_exposed) (1 week ago)
 
 
 #### 🔭 Latest releases I've contributed to
