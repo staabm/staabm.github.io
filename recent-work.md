@@ -40,6 +40,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Add more enum small/greater-equal tests](https://github.com/phpstan/phpstan-src/pull/7581) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
 - [Fix BetterReflectionProvider using ReflectionEnum on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7574) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 day ago)
 - [Fix internal reflection adapter reporting enum cases as constants](https://github.com/phpstan/phpstan-src/pull/7573) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 day ago)
 - [Try running PHPUnit 14-dev](https://github.com/phpstan/phpstan-src/pull/7535) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (2 days ago)
@@ -54,7 +55,6 @@
 - [Fix runtime type-error when data-provider name is a string which php auto-casts to int](https://github.com/phpstan/phpstan-phpunit/pull/396) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (5 days ago)
 - [More precise `debug_backtrace()` return type](https://github.com/phpstan/phpstan-src/pull/7495) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
 - [Fix `AnalyserIntegrationTest::testBug16052` on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7492) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
-- [Revert &#34;Fix build (#393)&#34;](https://github.com/phpstan/phpstan-phpunit/pull/394) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 week ago)
 
 
 #### 🔭 Latest releases I've contributed to
