@@ -40,6 +40,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Fix backed enum comparison not always detected](https://github.com/phpstan/phpstan-src/pull/7591) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
 - [Add more enum small/greater-equal tests](https://github.com/phpstan/phpstan-src/pull/7581) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 day ago)
 - [Fix BetterReflectionProvider using ReflectionEnum on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7574) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (2 days ago)
 - [Fix internal reflection adapter reporting enum cases as constants](https://github.com/phpstan/phpstan-src/pull/7573) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (2 days ago)
@@ -54,11 +55,11 @@
 - [JsonThrowOnErrorDynamicReturnTypeExtension: prevent unnecessary work](https://github.com/phpstan/phpstan-src/pull/7497) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
 - [Fix runtime type-error when data-provider name is a string which php auto-casts to int](https://github.com/phpstan/phpstan-phpunit/pull/396) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (6 days ago)
 - [More precise `debug_backtrace()` return type](https://github.com/phpstan/phpstan-src/pull/7495) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
-- [Fix `AnalyserIntegrationTest::testBug16052` on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7492) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
+- [kimai/kimai](https://github.com/kimai/kimai) - [2.78.0](https://github.com/kimai/kimai/releases/tag/2.78.0) (today)
 - [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) - [3.0.40](https://github.com/FriendsOfREDAXO/rexstan/releases/tag/3.0.40) (2 days ago)
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.6](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.6) (2 days ago)
 - [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.19.0](https://github.com/Leantime/leantime/releases/tag/v3.19.0) (3 days ago)
@@ -68,4 +69,3 @@
 - [grokability/snipe-it](https://github.com/grokability/snipe-it) - [v8.8.7](https://github.com/grokability/snipe-it/releases/tag/v8.8.7) (6 days ago)
 - [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.10](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.10) (6 days ago)
 - [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.1](https://github.com/symplify/phpstan-rules/releases/tag/14.22.1) (6 days ago)
-- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [1.0.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/1.0.0) (6 days ago)
