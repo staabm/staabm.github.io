@@ -59,10 +59,10 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.19.1](https://github.com/Leantime/leantime/releases/tag/v3.19.1) (today)
 - [kimai/kimai](https://github.com/kimai/kimai) - [2.78.0](https://github.com/kimai/kimai/releases/tag/2.78.0) (1 day ago)
 - [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) - [3.0.40](https://github.com/FriendsOfREDAXO/rexstan/releases/tag/3.0.40) (3 days ago)
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.6](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.6) (3 days ago)
-- [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.19.0](https://github.com/Leantime/leantime/releases/tag/v3.19.0) (4 days ago)
 - [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) - [0.3.6](https://github.com/staabm/phpstan-todo-by/releases/tag/0.3.6) (6 days ago)
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) - [2.4.1](https://github.com/phpstan/phpstan/releases/tag/2.4.1) (1 week ago)
 - [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) - [2.4.1](https://github.com/phpstan/turbo-ext/releases/tag/2.4.1) (1 week ago)
