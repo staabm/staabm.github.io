@@ -3,15 +3,15 @@
 
 #### 💻 Check out what I'm currently working on
 
-- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
-- [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (3 days ago)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (3 days ago)
-- [phpstan/phpstan](https://github.com/phpstan/phpstan) (3 days ago)
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (5 days ago)
-- [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (6 days ago)
+- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 day ago)
+- [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (4 days ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (4 days ago)
+- [phpstan/phpstan](https://github.com/phpstan/phpstan) (4 days ago)
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (6 days ago)
+- [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 week ago)
 - [redaxo/core](https://github.com/redaxo/core) (1 week ago)
 - [phpstan/phpdoc-parser](https://github.com/phpstan/phpdoc-parser) (2 weeks ago)
-- [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (2 weeks ago)
+- [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (3 weeks ago)
 - [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) (3 weeks ago)
 
 
@@ -40,18 +40,18 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Fix backed enum comparison not always detected](https://github.com/phpstan/phpstan-src/pull/7591) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 day ago)
-- [Add more enum small/greater-equal tests](https://github.com/phpstan/phpstan-src/pull/7581) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (2 days ago)
-- [Fix BetterReflectionProvider using ReflectionEnum on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7574) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (3 days ago)
-- [Fix internal reflection adapter reporting enum cases as constants](https://github.com/phpstan/phpstan-src/pull/7573) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (3 days ago)
-- [Try running PHPUnit 14-dev](https://github.com/phpstan/phpstan-src/pull/7535) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
-- [Mergeable: suggest providing a minimal fork](https://github.com/phpstan/phpstan/pull/16095) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (4 days ago)
-- [Fix `parallel.processTimeout` does not end a stuck worker](https://github.com/phpstan/phpstan-src/pull/7530) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
-- [Check `#[TestWith]` data against PHPUnit test method parameters](https://github.com/phpstan/phpstan-phpunit/pull/397) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (5 days ago)
-- [Invalidate TODO by version errors when the latest git tag changes](https://github.com/staabm/phpstan-todo-by/pull/222) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (6 days ago)
-- [ serve results from cache when backend response with errors or is not available](https://github.com/staabm/phpstan-todo-by/pull/221) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (6 days ago)
-- [Invalidate result-cache for files containing a TODO comment with url based on `todo_by.http.revalidateAfter` NEON setting](https://github.com/staabm/phpstan-todo-by/pull/220) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (6 days ago)
-- [Re-Analyze files automatically after TODO comments date expires](https://github.com/staabm/phpstan-todo-by/pull/219) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (6 days ago)
+- [Fix backed enum comparison not always detected](https://github.com/phpstan/phpstan-src/pull/7591) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (2 days ago)
+- [Add more enum small/greater-equal tests](https://github.com/phpstan/phpstan-src/pull/7581) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (3 days ago)
+- [Fix BetterReflectionProvider using ReflectionEnum on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7574) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
+- [Fix internal reflection adapter reporting enum cases as constants](https://github.com/phpstan/phpstan-src/pull/7573) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (4 days ago)
+- [Try running PHPUnit 14-dev](https://github.com/phpstan/phpstan-src/pull/7535) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
+- [Mergeable: suggest providing a minimal fork](https://github.com/phpstan/phpstan/pull/16095) on [phpstan/phpstan](https://github.com/phpstan/phpstan) (5 days ago)
+- [Fix `parallel.processTimeout` does not end a stuck worker](https://github.com/phpstan/phpstan-src/pull/7530) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (5 days ago)
+- [Check `#[TestWith]` data against PHPUnit test method parameters](https://github.com/phpstan/phpstan-phpunit/pull/397) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (6 days ago)
+- [Invalidate TODO by version errors when the latest git tag changes](https://github.com/staabm/phpstan-todo-by/pull/222) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 week ago)
+- [ serve results from cache when backend response with errors or is not available](https://github.com/staabm/phpstan-todo-by/pull/221) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 week ago)
+- [Invalidate result-cache for files containing a TODO comment with url based on `todo_by.http.revalidateAfter` NEON setting](https://github.com/staabm/phpstan-todo-by/pull/220) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 week ago)
+- [Re-Analyze files automatically after TODO comments date expires](https://github.com/staabm/phpstan-todo-by/pull/219) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 week ago)
 - [JsonThrowOnErrorDynamicReturnTypeExtension: prevent unnecessary work](https://github.com/phpstan/phpstan-src/pull/7497) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 - [Fix runtime type-error when data-provider name is a string which php auto-casts to int](https://github.com/phpstan/phpstan-phpunit/pull/396) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 week ago)
 - [More precise `debug_backtrace()` return type](https://github.com/phpstan/phpstan-src/pull/7495) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
@@ -59,11 +59,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.19.1](https://github.com/Leantime/leantime/releases/tag/v3.19.1) (today)
-- [kimai/kimai](https://github.com/kimai/kimai) - [2.78.0](https://github.com/kimai/kimai/releases/tag/2.78.0) (1 day ago)
-- [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) - [3.0.40](https://github.com/FriendsOfREDAXO/rexstan/releases/tag/3.0.40) (3 days ago)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.6](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.6) (3 days ago)
-- [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) - [0.3.6](https://github.com/staabm/phpstan-todo-by/releases/tag/0.3.6) (6 days ago)
+- [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.19.1](https://github.com/Leantime/leantime/releases/tag/v3.19.1) (1 day ago)
+- [kimai/kimai](https://github.com/kimai/kimai) - [2.78.0](https://github.com/kimai/kimai/releases/tag/2.78.0) (2 days ago)
+- [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) - [3.0.40](https://github.com/FriendsOfREDAXO/rexstan/releases/tag/3.0.40) (4 days ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.6](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.6) (4 days ago)
+- [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) - [0.3.6](https://github.com/staabm/phpstan-todo-by/releases/tag/0.3.6) (1 week ago)
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) - [2.4.1](https://github.com/phpstan/phpstan/releases/tag/2.4.1) (1 week ago)
 - [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) - [2.4.1](https://github.com/phpstan/turbo-ext/releases/tag/2.4.1) (1 week ago)
 - [grokability/snipe-it](https://github.com/grokability/snipe-it) - [v8.8.7](https://github.com/grokability/snipe-it/releases/tag/v8.8.7) (1 week ago)
