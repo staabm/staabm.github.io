@@ -59,6 +59,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [zizmorcore/zizmor-action](https://github.com/zizmorcore/zizmor-action) - [v0.10.0](https://github.com/zizmorcore/zizmor-action/releases/tag/v0.10.0) (today)
 - [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [1.1.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/1.1.0) (today)
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.7](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.7) (today)
 - [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.19.1](https://github.com/Leantime/leantime/releases/tag/v3.19.1) (1 day ago)
@@ -68,4 +69,3 @@
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) - [2.4.1](https://github.com/phpstan/phpstan/releases/tag/2.4.1) (1 week ago)
 - [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) - [2.4.1](https://github.com/phpstan/turbo-ext/releases/tag/2.4.1) (1 week ago)
 - [grokability/snipe-it](https://github.com/grokability/snipe-it) - [v8.8.7](https://github.com/grokability/snipe-it/releases/tag/v8.8.7) (1 week ago)
-- [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.10](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.10) (1 week ago)
