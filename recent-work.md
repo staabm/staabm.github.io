@@ -59,13 +59,13 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [1.1.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/1.1.0) (today)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.7](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.7) (today)
 - [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.19.1](https://github.com/Leantime/leantime/releases/tag/v3.19.1) (1 day ago)
 - [kimai/kimai](https://github.com/kimai/kimai) - [2.78.0](https://github.com/kimai/kimai/releases/tag/2.78.0) (2 days ago)
 - [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) - [3.0.40](https://github.com/FriendsOfREDAXO/rexstan/releases/tag/3.0.40) (4 days ago)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.6](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.6) (4 days ago)
 - [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) - [0.3.6](https://github.com/staabm/phpstan-todo-by/releases/tag/0.3.6) (1 week ago)
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) - [2.4.1](https://github.com/phpstan/phpstan/releases/tag/2.4.1) (1 week ago)
 - [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) - [2.4.1](https://github.com/phpstan/turbo-ext/releases/tag/2.4.1) (1 week ago)
 - [grokability/snipe-it](https://github.com/grokability/snipe-it) - [v8.8.7](https://github.com/grokability/snipe-it/releases/tag/v8.8.7) (1 week ago)
 - [phpstan/phpstan-doctrine](https://github.com/phpstan/phpstan-doctrine) - [2.1.10](https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.10) (1 week ago)
-- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.1](https://github.com/symplify/phpstan-rules/releases/tag/14.22.1) (1 week ago)
