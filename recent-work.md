@@ -59,8 +59,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [1.1.1](https://github.com/mspirkov/yii2-phpstan/releases/tag/1.1.1) (today)
 - [zizmorcore/zizmor-action](https://github.com/zizmorcore/zizmor-action) - [v0.10.0](https://github.com/zizmorcore/zizmor-action/releases/tag/v0.10.0) (1 day ago)
-- [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [1.1.0](https://github.com/mspirkov/yii2-phpstan/releases/tag/1.1.0) (1 day ago)
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.7](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.7) (1 day ago)
 - [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.19.1](https://github.com/Leantime/leantime/releases/tag/v3.19.1) (2 days ago)
 - [kimai/kimai](https://github.com/kimai/kimai) - [2.78.0](https://github.com/kimai/kimai/releases/tag/2.78.0) (3 days ago)
