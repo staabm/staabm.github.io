@@ -59,6 +59,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) - [4.0.5](https://github.com/PHPCSStandards/PHP_CodeSniffer/releases/tag/4.0.5) (today)
 - [mspirkov/yii2-phpstan](https://github.com/mspirkov/yii2-phpstan) - [1.1.1](https://github.com/mspirkov/yii2-phpstan/releases/tag/1.1.1) (1 day ago)
 - [zizmorcore/zizmor-action](https://github.com/zizmorcore/zizmor-action) - [v0.10.0](https://github.com/zizmorcore/zizmor-action/releases/tag/v0.10.0) (2 days ago)
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.7](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.7) (2 days ago)
@@ -68,4 +69,3 @@
 - [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) - [0.3.6](https://github.com/staabm/phpstan-todo-by/releases/tag/0.3.6) (1 week ago)
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) - [2.4.1](https://github.com/phpstan/phpstan/releases/tag/2.4.1) (1 week ago)
 - [phpstan/turbo-ext](https://github.com/phpstan/turbo-ext) - [2.4.1](https://github.com/phpstan/turbo-ext/releases/tag/2.4.1) (1 week ago)
-- [grokability/snipe-it](https://github.com/grokability/snipe-it) - [v8.8.7](https://github.com/grokability/snipe-it/releases/tag/v8.8.7) (1 week ago)
