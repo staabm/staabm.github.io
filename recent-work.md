@@ -59,7 +59,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.3](https://github.com/symplify/phpstan-rules/releases/tag/14.22.3) (today)
+- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.4](https://github.com/symplify/phpstan-rules/releases/tag/14.22.4) (today)
 - [PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) - [v3.96.3](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.96.3) (today)
 - [grokability/snipe-it](https://github.com/grokability/snipe-it) - [v8.8.8](https://github.com/grokability/snipe-it/releases/tag/v8.8.8) (2 days ago)
 - [kimai/kimai](https://github.com/kimai/kimai) - [2.79.0](https://github.com/kimai/kimai/releases/tag/2.79.0) (2 days ago)
