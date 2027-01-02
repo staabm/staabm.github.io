@@ -3,10 +3,10 @@
 
 #### 💻 Check out what I'm currently working on
 
-- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 day ago)
+- [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
 - [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) (1 week ago)
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 week ago)
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) (1 week ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) (1 week ago)
 - [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 week ago)
 - [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 week ago)
 - [redaxo/core](https://github.com/redaxo/core) (2 weeks ago)
@@ -40,6 +40,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Stabilize TypeCombinatorBench](https://github.com/phpstan/phpstan-src/pull/7631) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (today)
 - [Fix backed enum comparison not always detected](https://github.com/phpstan/phpstan-src/pull/7591) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
 - [Add more enum small/greater-equal tests](https://github.com/phpstan/phpstan-src/pull/7581) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 - [Fix BetterReflectionProvider using ReflectionEnum on PHP 8.0](https://github.com/phpstan/phpstan-src/pull/7574) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
@@ -54,12 +55,12 @@
 - [Re-Analyze files automatically after TODO comments date expires](https://github.com/staabm/phpstan-todo-by/pull/219) on [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) (1 week ago)
 - [JsonThrowOnErrorDynamicReturnTypeExtension: prevent unnecessary work](https://github.com/phpstan/phpstan-src/pull/7497) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 - [Fix runtime type-error when data-provider name is a string which php auto-casts to int](https://github.com/phpstan/phpstan-phpunit/pull/396) on [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) (1 week ago)
-- [More precise `debug_backtrace()` return type](https://github.com/phpstan/phpstan-src/pull/7495) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 
 
 #### 🔭 Latest releases I've contributed to
 
-- [PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) - [v3.96.2](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.96.2) (1 day ago)
+- [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) - [14.22.3](https://github.com/symplify/phpstan-rules/releases/tag/14.22.3) (today)
+- [PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) - [v3.96.3](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.96.3) (today)
 - [grokability/snipe-it](https://github.com/grokability/snipe-it) - [v8.8.8](https://github.com/grokability/snipe-it/releases/tag/v8.8.8) (2 days ago)
 - [kimai/kimai](https://github.com/kimai/kimai) - [2.79.0](https://github.com/kimai/kimai/releases/tag/2.79.0) (2 days ago)
 - [PHPCSStandards/PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) - [4.0.5](https://github.com/PHPCSStandards/PHP_CodeSniffer/releases/tag/4.0.5) (2 days ago)
@@ -68,4 +69,3 @@
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - [13.5.7](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.7) (4 days ago)
 - [Leantime/leantime](https://github.com/Leantime/leantime) - [v3.19.1](https://github.com/Leantime/leantime/releases/tag/v3.19.1) (5 days ago)
 - [FriendsOfREDAXO/rexstan](https://github.com/FriendsOfREDAXO/rexstan) - [3.0.40](https://github.com/FriendsOfREDAXO/rexstan/releases/tag/3.0.40) (1 week ago)
-- [staabm/phpstan-todo-by](https://github.com/staabm/phpstan-todo-by) - [0.3.6](https://github.com/staabm/phpstan-todo-by/releases/tag/0.3.6) (1 week ago)
